@@ -1,5 +1,6 @@
 {
   "name": "yncki/php-fast-image-compare",
+  "version": "1.0.7",
   "description": "Image Comparer with different aspect ratios and sizes. Can extract duplicate and unique images in directory and much more.",
   "keywords":[
     "image",
